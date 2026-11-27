@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <rect width="1920" height="1080" fill="#050814"/>
+
+  <text x="960" y="115" text-anchor="middle" fill="#8B5CF6" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">ACTIVE RESEARCH &amp; FUTURE POSSIBILITIES</text>
+  <text x="960" y="182" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700">Quantum AI: Two Distinct Directions</text>
+
+  <!-- Left Column: AI for Quantum -->
+  <rect x="160" y="245" width="760" height="580" rx="24" fill="#0B132B" stroke="#10B981" stroke-width="3"/>
+  <rect x="210" y="285" width="265" height="40" rx="20" fill="#064E3B" stroke="#10B981" stroke-width="2"/>
+  <text x="342" y="312" text-anchor="middle" fill="#10B981" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">HAPPENING TODAY</text>
+
+  <text x="210" y="388" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700">1. Classical AI → Quantum</text>
+  <text x="210" y="438" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="24">Using neural nets &amp; ML to build better QPUs:</text>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="25" fill="#E2E8F0">
+    <circle cx="230" cy="515" r="7" fill="#10B981"/>
+    <text x="255" y="523">Automated Qubit Calibration &amp; Pulse Tuning</text>
+
+    <circle cx="230" cy="585" r="7" fill="#10B981"/>
+    <text x="255" y="593">Real-Time Quantum Error Decoding</text>
+
+    <circle cx="230" cy="655" r="7" fill="#10B981"/>
+    <text x="255" y="663">Circuit Compilation &amp; Noise Characterization</text>
+  </g>
+
+  <rect x="210" y="725" width="660" height="64" rx="12" fill="#050814" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="540" y="765" text-anchor="middle" fill="#10B981" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="600">Already deployed across modern quantum labs</text>
+
+  <!-- Right Column: Quantum for AI -->
+  <rect x="1000" y="245" width="760" height="580" rx="24" fill="#0B132B" stroke="#00D4FF" stroke-width="3"/>
+  <rect x="1050" y="285" width="290" height="40" rx="20" fill="#0F172A" stroke="#00D4FF" stroke-width="2"/>
+  <text x="1195" y="312" text-anchor="middle" fill="#00D4FF" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">OPEN RESEARCH FRONTIER</text>
+
+  <text x="1050" y="388" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700">2. Quantum → AI (QML)</text>
+  <text x="1050" y="438" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="24">Quantum kernels, variational circuits &amp; QNNs:</text>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="25" fill="#E2E8F0">
+    <circle cx="1070" cy="515" r="7" fill="#00D4FF"/>
+    <text x="1095" y="523">High-Dimensional Quantum Feature Maps</text>
+
+    <circle cx="1070" cy="585" r="7" fill="#00D4FF"/>
+    <text x="1095" y="593">Learning Directly on Quantum Data</text>
+  </g>
+
+  <!-- 3 Bottleneck Warning Pills -->
+  <text x="1050" y="665" fill="#F59E0B" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="700">KEY OPEN BOTTLENECKS (HONEST SCIENCE):</text>
+  <rect x="1050" y="692" width="190" height="54" rx="12" fill="#050814" stroke="#F59E0B" stroke-width="2"/>
+  <text x="1145" y="726" text-anchor="middle" fill="#F59E0B" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Hardware Noise</text>
+
+  <rect x="1260" y="692" width="215" height="54" rx="12" fill="#050814" stroke="#F59E0B" stroke-width="2"/>
+  <text x="1367" y="726" text-anchor="middle" fill="#F59E0B" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Data Loading</text>
+
+  <rect x="1495" y="692" width="225" height="54" rx="12" fill="#050814" stroke="#F59E0B" stroke-width="2"/>
+  <text x="1607" y="726" text-anchor="middle" fill="#F59E0B" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Barren Plateaus</text>
+
+  <text x="960" y="950" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="23">Quantum computers do NOT automatically make classical AI faster or better — Module 6 explores why.</text>
+</svg>

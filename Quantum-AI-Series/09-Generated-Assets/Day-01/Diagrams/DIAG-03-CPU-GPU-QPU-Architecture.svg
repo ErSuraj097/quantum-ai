@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <rect width="1920" height="1080" fill="#050814"/>
+
+  <text x="960" y="120" text-anchor="middle" fill="#00D4FF" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">ESTABLISHED ARCHITECTURE • NO LAPTOP REPLACEMENT</text>
+  <text x="960" y="185" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700">Quantum Computer = Specialized Co-Processor</text>
+
+  <!-- User Application Node -->
+  <rect x="140" y="445" width="320" height="190" rx="20" fill="#0B132B" stroke="#94A3B8" stroke-width="2.5"/>
+  <text x="300" y="520" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">Real-World</text>
+  <text x="300" y="562" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">Application</text>
+  <text x="300" y="605" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="19">Orchestrated by Classical OS</text>
+
+  <!-- Arrows -->
+  <path d="M 460 510 L 670 340" stroke="#F59E0B" stroke-width="5" fill="none"/>
+  <polygon points="675,336 655,340 666,354" fill="#F59E0B"/>
+  <path d="M 460 570 L 670 735" stroke="#00D4FF" stroke-width="5" fill="none"/>
+  <polygon points="675,739 666,721 655,735" fill="#00D4FF"/>
+
+  <!-- Classical CPU + GPU Box -->
+  <rect x="680" y="245" width="520" height="230" rx="22" fill="#0B132B" stroke="#F59E0B" stroke-width="3"/>
+  <text x="940" y="305" text-anchor="middle" fill="#F59E0B" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="2">CLASSICAL CPU + GPU</text>
+  <text x="940" y="355" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">Best For Everyday Computing</text>
+  <text x="940" y="405" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="21">Web, Video, Databases, Games</text>
+  <text x="940" y="440" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="21">Standard Deep Learning &amp; LLMs</text>
+
+  <!-- Quantum QPU Box -->
+  <rect x="680" y="605" width="520" height="230" rx="22" fill="#0B132B" stroke="#00D4FF" stroke-width="3"/>
+  <text x="940" y="665" text-anchor="middle" fill="#00D4FF" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="2">QUANTUM QPU (CO-PROCESSOR)</text>
+  <text x="940" y="715" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700">Specific Mathematical Structure</text>
+  <text x="940" y="765" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="21">Molecular &amp; Material Simulation</text>
+  <text x="940" y="800" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="21">Factoring (Shor), Search, QML Research</text>
+
+  <!-- Classical Readout Feedback -->
+  <path d="M 1200 720 L 1380 720 L 1380 360 L 1215 360" stroke="#8B5CF6" stroke-width="4" stroke-dasharray="10,8" fill="none"/>
+  <polygon points="1205,360 1223,351 1223,369" fill="#8B5CF6"/>
+
+  <!-- Output Card -->
+  <rect x="1420" y="445" width="360" height="190" rx="20" fill="#0B132B" stroke="#8B5CF6" stroke-width="2.5"/>
+  <text x="1600" y="515" text-anchor="middle" fill="#8B5CF6" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="2">CLASSICAL READOUT</text>
+  <text x="1600" y="562" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">0s &amp; 1s Returned</text>
+  <text x="1600" y="604" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="20">Classical Post-Processing</text>
+
+  <text x="960" y="965" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="23">Just as GPUs accelerated graphics &amp; AI without replacing CPUs, QPUs work alongside classical systems.</text>
+</svg>

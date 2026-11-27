@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="curveCyan" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="peakGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#050814"/>
+
+  <!-- Header -->
+  <text x="160" y="110" fill="#00D4FF" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">ESTABLISHED SCIENCE • RICHARD FEYNMAN (1981–82)</text>
+  <text x="160" y="175" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="700">Why Simulating Quantum Nature Hits a Wall</text>
+
+  <!-- Chart Box -->
+  <rect x="160" y="230" width="1600" height="700" rx="20" fill="#0B132B" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Gridlines -->
+  <g stroke="#1E293B" stroke-width="1.5" stroke-dasharray="6,6">
+    <line x1="280" y1="330" x2="1640" y2="330"/>
+    <line x1="280" y1="480" x2="1640" y2="480"/>
+    <line x1="280" y1="630" x2="1640" y2="630"/>
+    <line x1="280" y1="780" x2="1640" y2="780"/>
+  </g>
+
+  <!-- Axes -->
+  <line x1="280" y1="290" x2="280" y2="830" stroke="#94A3B8" stroke-width="3"/>
+  <line x1="280" y1="830" x2="1660" y2="830" stroke="#94A3B8" stroke-width="3"/>
+
+  <!-- Axis Labels -->
+  <text x="970" y="895" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">Number of Coupled Two-Level Quantum Particles (n)</text>
+  <text x="220" y="560" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600" transform="rotate(-90 220 560)">State-Space Parameters Required (2ⁿ)</text>
+
+  <!-- Classical Linear Comparison Line -->
+  <line x1="280" y1="818" x2="1620" y2="775" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/>
+  <text x="1480" y="758" fill="#F59E0B" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">Linear Classical Scaling (n)</text>
+
+  <!-- Exponential Curve 2^n -->
+  <path d="M 280 822 C 750 820, 1080 805, 1260 690 C 1380 610, 1470 460, 1545 300" fill="none" stroke="url(#curveCyan)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="1545" cy="300" r="90" fill="url(#peakGlow)"/>
+
+  <!-- Milestones along curve -->
+  <g font-family="Inter, Arial, sans-serif">
+    <circle cx="560" cy="818" r="9" fill="#00D4FF"/>
+    <text x="560" y="790" text-anchor="middle" fill="#94A3B8" font-size="20">n = 10 → 1,024</text>
+
+    <circle cx="1100" cy="765" r="10" fill="#00D4FF"/>
+    <text x="1060" y="732" text-anchor="middle" fill="#CBD5E1" font-size="21" font-weight="600">n = 30 → ~1 Billion</text>
+
+    <circle cx="1455" cy="465" r="12" fill="#00D4FF" stroke="#F1F5F9" stroke-width="3"/>
+    <rect x="1040" y="395" width="385" height="82" rx="12" fill="#050814" stroke="#00D4FF" stroke-width="2"/>
+    <text x="1232" y="432" text-anchor="middle" fill="#00D4FF" font-size="23" font-weight="700">n = 50 → ~10¹⁵ States</text>
+    <text x="1232" y="462" text-anchor="middle" fill="#94A3B8" font-size="18">Petabytes of Exact Amplitudes</text>
+
+    <circle cx="1545" cy="300" r="13" fill="#8B5CF6" stroke="#F1F5F9" stroke-width="3"/>
+    <text x="1570" y="308" fill="#F1F5F9" font-size="24" font-weight="700">2ⁿ Exponential Wall</text>
+  </g>
+
+  <!-- Quote Callout -->
+  <text x="960" y="995" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="24" font-style="italic">"Nature isn't classical, dammit, and if you want to make a simulation of nature, you'd better make it quantum mechanical." — R. Feynman (1982)</text>
+</svg>

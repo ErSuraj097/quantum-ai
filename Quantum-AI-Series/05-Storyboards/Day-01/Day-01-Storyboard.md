@@ -1,0 +1,22 @@
+# Day 01 — Scene-by-Scene Storyboard, On-Screen Text & Camera Plan
+
+**Episode:** Day 01 / 60 — *What is Quantum Computing?*  
+**Visual Aesthetic:** Deep Black (`#050814`), Quantum Navy (`#0B132B`), Electric Cyan (`#00D4FF`), Quantum Violet (`#8B5CF6`), Classical Gold (`#F59E0B`).  
+**Typography Rule:** Max 6–10 words per card. Crisp sans-serif (`Inter` / `Space Grotesk`).
+
+---
+
+| Scene | Timecode | Visual Description | On-Screen Text (Exact) | Camera & Transition |
+|---|---|---|---|---|
+| **01** | `00:00 – 00:22` | Photorealistic server racks of a modern supercomputer transitioning smoothly into a glowing 3D caffeine molecule with trembling electron clouds. | `10¹⁸+ Calculations / Sec` → `1 Molecule = Computational Wall` | Slow dolly-in toward server rack LEDs; match-cut morph into molecule orbital cloud. |
+| **02** | `00:22 – 00:45` | Split visual: sci-fi clickbait headlines floating briefly and shattering cleanly, leaving a calm dark quantum lab dilution fridge silhouette. | `HYPE vs REALITY` / `DAY 01 / 60: ZERO TO ADVANCED` | Subtle push-in; clean radial wipe transition into Series Bumper. |
+| **03** | `00:45 – 00:50` | **Series Intro Bumper:** Two waves (`#00D4FF` & `#8B5CF6`) interfere and lock into a Bloch sphere icon + title lockup. | `QUANTUM AI` / `ZERO TO ADVANCED • DAY 01 / 60` | Smooth kinetic zoom-out; cross-dissolve (0.4s) to Scene 4. |
+| **04** | `00:50 – 01:45` | Clean 60-day horizontal progress timeline (`Day 01` glowing on left → `M1` to `M6` nodes), followed by 3 minimal objective cards. | `60-DAY ROADMAP` / `1. Why Quantum? 2. What It Is 3. Reality Today` | Gentle horizontal pan across timeline; card slide-up (ease-out). |
+| **05** | `01:45 – 03:45` | Historical documentary look: stylized 1981 lecture chalkboard aesthetic morphing into an exponential graph ($2^n$ curve skyrocketing off screen vs linear $n$). | `Richard Feynman (1981–82)` / `Exponential Growth: 2ⁿ` | Slow Ken Burns zoom on chalkboard quote; vertical tilt up following the $2^n$ curve. |
+| **06** | `03:45 – 04:45` | Macro 3D cutaway of a silicon CPU transistor (`0` / `1` amber gates) contrasted side-by-side with a glowing gold/cyan superconducting chip inside a dilution fridge. | `ESTABLISHED SCIENCE` (badge) / `Classical Bit (0 or 1)` vs `Qubit (Physical Quantum System)` | Smooth split-screen slide; orbit camera 15° around superconducting chip. |
+| **07** | `04:45 – 05:50` | Clean physics animation: **NOT** a confused coin spinning endlessly; instead show two probability wave rings interfering—constructive peak on one output, cancellation on others, collapsing to a crisp `0` or `1` detector dot. | `Superposition ≠ Brute Force` / `1. Superposition • 2. Entanglement • 3. Interference` | Locked macro top-down view on wave tank; smooth focus rack to final collapsed readout. |
+| **08** | `05:50 – 06:55` | Hardware metaphor diagram: CPU + GPU + QPU working together on a motherboard bus, showing everyday apps routing to CPU/GPU and molecular simulation routing to QPU. | `Specialized Co-Processor` / `CPU / GPU: Everyday Tasks • QPU: Specific Problems` | Clean 2.5D orthographic pan left-to-right following data packets. |
+| **09** | `06:55 – 07:45` | Real laboratory atmosphere: golden chandelier-style dilution refrigerator cooling down (`300 K → 0.015 K`) with subtle noise ripples disturbing a fragile qubit sphere (**Decoherence**). | `ACTIVE RESEARCH` (badge) / `NISQ Era (Preskill, 2018)` / `Fragile Qubits = Decoherence` | Slow crane-down along golden fridge stages; subtle vignette pulse on noise ripples. |
+| **10** | `07:45 – 09:45` | Two-column clean diagram: Left = `AI → Quantum` (error control); Right = `Quantum → AI` (kernels/circuits) with 3 bottleneck warning icons (`Noise`, `Data Loading`, `Barren Plateaus`). | `ACTIVE RESEARCH / FUTURE` / `AI for Quantum` vs `Quantum for AI` | Smooth center split; gentle zoom-in on each column as narrated. |
+| **11** | `09:45 – 10:45` | Minimalist 3-icon summary grid glowing calmly over `#050814` subtle particle grid. | `3 Key Takeaways` / `1. Exponential Nature • 2. Interference • 3. Co-Processor` | Slow drift-back camera; clean stagger fade-in. |
+| **12** | `10:45 – 11:30` | Engagement prompt card + Day 02 teaser preview (CPU die vs Quantum chip visual) + Series Outro end-screen frame. | `Comment Your Pick!` / `Next: Day 02 — Classical vs Quantum` | Subtle zoom-out into standardized 15s Outro layout. |

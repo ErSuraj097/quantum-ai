@@ -1,0 +1,15 @@
+# macOS & Python
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary video build artifacts
+**/_build/
+
+# Large generated audio/video binaries (exceeds GitHub 100 MB limit; regenerate via scripts/)
+**/09-Generated-Assets/**/Audio/*.wav
+**/09-Generated-Assets/**/Audio/*.mp3
+**/09-Generated-Assets/**/Videos/*.mp4
+**/13-Published-Videos/**/*.mp4

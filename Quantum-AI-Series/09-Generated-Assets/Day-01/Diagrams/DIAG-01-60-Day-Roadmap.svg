@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#050814"/>
+
+  <!-- Subtle background grid -->
+  <g stroke="#0F172A" stroke-width="1">
+    <line x1="0" y1="270" x2="1920" y2="270"/>
+    <line x1="0" y1="540" x2="1920" y2="540"/>
+    <line x1="0" y1="810" x2="1920" y2="810"/>
+    <line x1="480" y1="0" x2="480" y2="1080"/>
+    <line x1="960" y1="0" x2="960" y2="1080"/>
+    <line x1="1440" y1="0" x2="1440" y2="1080"/>
+  </g>
+
+  <!-- Header -->
+  <text x="960" y="150" text-anchor="middle" fill="#00D4FF" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="6">QUANTUM AI: FROM ZERO TO ADVANCED</text>
+  <text x="960" y="218" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="60" font-weight="700">60-Day Learning Roadmap</text>
+
+  <!-- Main Timeline Track -->
+  <line x1="210" y1="500" x2="1710" y2="500" stroke="#1E293B" stroke-width="8" stroke-linecap="round"/>
+  <line x1="210" y1="500" x2="360" y2="500" stroke="url(#trackGrad)" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Active Glow on Module 1 -->
+  <circle cx="210" cy="500" r="85" fill="url(#glowCyan)"/>
+
+  <!-- Module 1 (Active) -->
+  <g transform="translate(210, 500)">
+    <circle r="34" fill="#00D4FF" stroke="#F1F5F9" stroke-width="4"/>
+    <text y="8" text-anchor="middle" fill="#050814" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">M1</text>
+    <text y="-62" text-anchor="middle" fill="#00D4FF" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">DAYS 01–10</text>
+    <text y="85" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Foundations</text>
+    <text y="120" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="19">Qubits &amp; Reality</text>
+    <rect x="-78" y="148" width="156" height="36" rx="18" fill="#0B132B" stroke="#00D4FF" stroke-width="2"/>
+    <text y="172" text-anchor="middle" fill="#00D4FF" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">YOU ARE HERE</text>
+  </g>
+
+  <!-- Module 2 -->
+  <g transform="translate(510, 500)">
+    <circle r="28" fill="#0B132B" stroke="#8B5CF6" stroke-width="4"/>
+    <text y="7" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">M2</text>
+    <text y="-62" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="600">DAYS 11–20</text>
+    <text y="85" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">Core Concepts</text>
+    <text y="120" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="18">Gates &amp; Bloch Sphere</text>
+  </g>
+
+  <!-- Module 3 -->
+  <g transform="translate(810, 500)">
+    <circle r="28" fill="#0B132B" stroke="#334155" stroke-width="4"/>
+    <text y="7" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">M3</text>
+    <text y="-62" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="600">DAYS 21–30</text>
+    <text y="85" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">Quantum Math</text>
+    <text y="120" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="18">Vectors &amp; Dirac</text>
+  </g>
+
+  <!-- Module 4 -->
+  <g transform="translate(1110, 500)">
+    <circle r="28" fill="#0B132B" stroke="#334155" stroke-width="4"/>
+    <text y="7" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">M4</text>
+    <text y="-62" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="600">DAYS 31–40</text>
+    <text y="85" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">Practical Qiskit</text>
+    <text y="120" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="18">Python &amp; IBM Cloud</text>
+  </g>
+
+  <!-- Module 5 -->
+  <g transform="translate(1410, 500)">
+    <circle r="28" fill="#0B132B" stroke="#334155" stroke-width="4"/>
+    <text y="7" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">M5</text>
+    <text y="-62" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="600">DAYS 41–50</text>
+    <text y="85" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">Algorithms &amp; QEC</text>
+    <text y="120" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="18">Shor, Grover &amp; Noise</text>
+  </g>
+
+  <!-- Module 6 -->
+  <g transform="translate(1710, 500)">
+    <circle r="28" fill="#0B132B" stroke="#334155" stroke-width="4"/>
+    <text y="7" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">M6</text>
+    <text y="-62" text-anchor="middle" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="600">DAYS 51–60</text>
+    <text y="85" text-anchor="middle" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">Quantum AI</text>
+    <text y="120" text-anchor="middle" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="18">QML &amp; Final Projects</text>
+  </g>
+
+  <!-- Footer Objectives -->
+  <rect x="260" y="790" width="1400" height="150" rx="20" fill="#0B132B" stroke="#1E293B" stroke-width="2"/>
+  <text x="960" y="842" text-anchor="middle" fill="#00D4FF" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3">TODAY'S 3 OBJECTIVES (DAY 01)</text>
+  <text x="490" y="898" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">1. Why Classical Struggles</text>
+  <text x="960" y="898" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">2. What a Qubit Really Is</text>
+  <text x="1430" y="898" text-anchor="middle" fill="#F1F5F9" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600">3. Science vs Hype Today</text>
+</svg>
